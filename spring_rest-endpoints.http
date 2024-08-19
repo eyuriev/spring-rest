@@ -1,0 +1,52 @@
+### Get all employees
+GET http://{{host}}:{{port}}/api/employees
+
+### Get by ID
+GET http://{{host}}:{{port}}/api/employees/1
+
+### Get by ID
+GET http://{{host}}:{{port}}/api/employees/50
+
+### Bad request
+GET http://{{host}}:{{port}}/api/employees/abcd
+
+### Add new
+POST http://{{host}}:{{port}}/api/employees
+Content-Type: application/json
+
+{
+  "name": "Mykola",
+  "surname": "Tarasenko",
+  "department": "GDPR",
+  "salary": 999
+}
+
+### Update existing
+PUT http://{{host}}:{{port}}/api/employees
+Content-Type: application/json
+
+{
+  "id": 61,
+  "name": "Mykola",
+  "surname": "Tarasenko",
+  "department": "HR",
+  "salary": 1002
+}
+
+### Update non-existing
+PUT http://{{host}}:{{port}}/api/employees
+Content-Type: application/json
+
+{
+  "id": 1000,
+  "name": "Mykola",
+  "surname": "Tarasenko",
+  "department": "HR",
+  "salary": 1002
+}
+
+### Delete existing
+DELETE http://{{host}}:{{port}}/api/employees/61
+
+### Delete non-existing
+DELETE http://{{host}}:{{port}}/api/employees/2000
